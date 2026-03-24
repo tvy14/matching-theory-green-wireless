@@ -66,6 +66,11 @@ input[type=range] { width: 100%; accent-color: var(--accent); cursor: pointer; }
 
 .btn-row { display: flex; gap: 6px; }
 
+.radio-row {
+  display: flex; align-items: center; gap: 6px; font-size: 11px; cursor: pointer; color: var(--text);
+}
+.radio-row input[type=radio] { accent-color: var(--accent); cursor: pointer; }
+
 .phase-badge {
   text-align: center; padding: 4px 8px; border-radius: 4px;
   font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px;
